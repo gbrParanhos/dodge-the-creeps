@@ -22,3 +22,4 @@ mono_crash.*.json
 Thumbs.db
 *.blend1
 *.tmp
+build/
