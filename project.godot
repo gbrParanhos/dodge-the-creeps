@@ -23,6 +23,10 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=1
 
+[dotnet]
+
+project/assembly_name="Primeiro Joguin"
+
 [editor]
 
 version_control/plugin_name="GitPlugin"
